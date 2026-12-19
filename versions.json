@@ -1,0 +1,26 @@
+{
+    "vault":  [
+                  {
+                      "version":  "1.0.2",
+                      "date":  "2026-12-19",
+                      "notes":  "Minor bug fixes.",
+                      "files":  {
+                                    "appimage":  {
+                                                     "url":  "https://github.com/Project-Solutions-2026/Vault/releases/download/v1.0.2/Vault_1.0.2_amd64.AppImage",
+                                                     "sig":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRN0toVTJ4MDF3T2hwc0FkNVpJUGRMRGxwV2JqemNST3RCVzhtU3hLZkZ3UDhPNnJHc01ndXpMT1ZTdXZxREYwUXZVZWlmaXRtaDdMT1YwRmczUm9yUEFRakhZdEdiYndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjU0NDcxCWZpbGU6VmF1bHRfMS4wLjJfYW1kNjQuQXBwSW1hZ2UKVXhVcWtTTTJkdE5yRW5CZjZrY3Nudkh6SnpzL1l1RnFQSkdyVnBRRmdKK1dRNmlEaVpGa2ZHRTZ6eUlDekxCUkVxL1FyWFpPT1p3dVc1dVYxdmFFQWc9PQo=",
+                                                     "size":  82921976
+                                                 },
+                                    "deb":  {
+                                                "url":  "https://github.com/Project-Solutions-2026/Vault/releases/download/v1.0.2/Vault_1.0.2_amd64.deb",
+                                                "sig":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRN0toVTJ4MDF3T3Q3UEVXUXA5ZGYzcVRqSmlvVHN4cDBnTFplZ0IxOEk5VDUzaDVnKzdtNkJlSEYxL2YzcGVYRWFjejR6QnZLa3E2S21aNjV5TDZ6WFZ6YUNtQk5MN1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjU0NDc0CWZpbGU6VmF1bHRfMS4wLjJfYW1kNjQuZGViCm9tQVE1RkhCcUpDS0cwNGxENUxWdjZUMjFlcThiWlBkL2s0YVVyaFJrd0FPbGVsaE93SXd6RENwZ2RULzVGR0hwYjBFa3dKbTFoQXpDVURNVFkvUURnPT0K",
+                                                "size":  4374362
+                                            },
+                                    "windows":  {
+                                                    "url":  "https://github.com/Project-Solutions-2026/Vault/releases/download/v1.0.2/Vault_1.0.2_x64-setup.exe",
+                                                    "sig":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRN0toVTJ4MDF3T2ptaHZzNFhiUnJzMVFkZEM5bkVzYUNVeDhtRGYzZEh6bWpLTmx4NXdsSVZ3elI3S1lZZ1BORUE2a0tiNmlSdmR5SEhWbzhTUUV6N2J6VDNJSnpGb3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjU0NDc2CWZpbGU6VmF1bHRfMS4wLjJfeDY0LXNldHVwLmV4ZQpCUTczSk9GR0R4dEljWVVLblZPWW9SV2hSYWlnWnFtTjBlY3pWWDE2KzlYa3hqd2M2Um9HR2owYjlUcnpMakh5VUdMSlA4c1RqQ3N4S2RJNmc5Y0VEQT09Cg==",
+                                                    "size":  4272388
+                                                }
+                                }
+                  }
+              ]
+}

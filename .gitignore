@@ -1,0 +1,6 @@
+/app/src-tauri/target/
+/app/src-tauri/gen/
+/builds/
+/release/
+build-log.txt
+make-release.*
