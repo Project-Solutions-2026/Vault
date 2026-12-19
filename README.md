@@ -30,11 +30,11 @@ Version 1.0 is a beta. Expect a few rough edges, and if something seems off, say
 
 Promo (56 s):
 
-https://github.com/user-attachments/assets/1013aed3-fde0-4571-894b-f8cacdeeab58
+https://github.com/user-attachments/assets/68805607-b9b0-4de7-9a28-cac8572168e2
 
 How to use it (1 min 24 s). It covers installing, creating a wallet, restoring one (including from Solutions Hub), receiving, sending with a QR picture, settings, locking and updates:
 
-https://github.com/user-attachments/assets/ff50ec19-ed97-46f1-901b-450d4018e3b4
+https://github.com/user-attachments/assets/69a1854c-786d-4747-8e84-566a1e6c77ad
 
 If you'd rather download them: [promo](media/vault-promo.mp4?raw=true), [how-to](media/vault-how-to.mp4?raw=true).
 
