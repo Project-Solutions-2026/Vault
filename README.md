@@ -172,8 +172,6 @@ If you find a security problem, please report it privately with the **Report a v
 
 ## Version history
 
-**A note on this repository:** this repository was started fresh in December 2026 to clean up its history. Older releases are no longer available here, and the newest version includes everything listed below.
-
 ### 1.0.2 (beta)
 
 - Minor bug fixes.
