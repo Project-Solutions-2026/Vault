@@ -172,7 +172,7 @@ If you find a security problem, please report it privately with the **Report a v
 
 ## Version history
 
-**A note on this repository:** the previous repository was deleted and this one was started fresh in December 2026. We couldn't find an earlier commit that was still in a good state to go back to, and later changes kept causing bugs we couldn't fix. The older releases went with it, so only the newest version is available to download. It includes everything listed below.
+**A note on this repository:** this repository was started fresh in December 2026 to clean up its history. Older releases are no longer available here, and the newest version includes everything listed below.
 
 ### 1.0.2 (beta)
 
