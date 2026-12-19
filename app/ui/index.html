@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vault</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="vault-root">
+    <div id="v-welcome" class="v-center hidden">
+      <img class="v-hero" src="icons/vault.svg" alt="">
+      <h2>Vault</h2>
+      <p class="muted">A wallet for Bitcoin, Litecoin, Dogecoin, Ethereum (with USDT and USDC) and Solana. Your keys are made on this computer and never leave it, locked with a password only you know.</p>
+      <div class="v-choices">
+        <button id="v-start-new" class="link-choice"><strong>Create a new wallet</strong><span>Get a new recovery phrase to write down.</span></button>
+        <button id="v-start-restore" class="link-choice"><strong>Restore a wallet</strong><span>Use a recovery phrase you already have, as words or BIP39 numbers. Moving from Solutions Hub? Restore with the phrase you saved there.</span></button>
+      </div>
+      <button id="v-welcome-updates" class="v-text-btn" type="button">Updates</button>
+    </div>
+    <div id="v-flow" class="v-center hidden"></div>
+    <form id="v-locked" class="v-center hidden" autocomplete="off">
+      <img class="v-hero" src="icons/vault.svg" alt="">
+      <h2>Vault is locked</h2>
+      <p class="muted">Enter your Vault password.</p>
+      <input id="v-unlock-pw" type="password" placeholder="Vault password" aria-label="Vault password">
+      <button class="primary" type="submit">Unlock</button>
+      <p id="v-unlock-msg" class="error" role="alert"></p>
+      <button id="v-locked-updates" class="v-text-btn" type="button">Updates</button>
+    </form>
+    <div id="v-app" class="vault hidden">
+      <aside class="v-side">
+        <div class="v-side-head">
+          <strong><img class="nav-icon" src="icons/vault.svg" alt="">Vault</strong>
+          <span id="v-test-badge" class="v-test hidden">TEST NETWORKS</span>
+        </div>
+        <div id="v-assets" class="v-assets"></div>
+        <div class="v-side-foot">
+          <button id="v-open-settings" class="secondary">Settings</button>
+          <button id="v-lock" class="secondary">Lock</button>
+        </div>
+        <button id="v-app-updates" class="v-text-btn" type="button">Updates <span id="update-dot" class="dot hidden" title="A newer version is available"></span></button>
+      </aside>
+      <div class="v-main" id="v-detail"></div>
+    </div>
+  </main>
+
+  <div id="v-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card v-card" id="v-modal-card"></div>
+  </div>
+
+  <script src="vault.js"></script>
+  <script src="updates.js"></script>
+</body>
+</html>
